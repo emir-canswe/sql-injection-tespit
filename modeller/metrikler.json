@@ -1,0 +1,236 @@
+{
+ "secilen": "Doğrusal SVM",
+ "neden": "Beş modelin çapraz doğrulama F2 değerleri 0,9918 ile 0,9938 arasında; bu fark katlar arası oynama düzeyinde olduğu için tek başına bir kazanan göstermiyor. Belirleyici olan, veri setinden bağımsız 60 geliştirme örneği oldu: Doğrusal SVM yalnızca 1 hata yaptı, diğer modeller 3-4. Test setinde Random Forest daha az hata yaptı (12'ye karşı 20, 5268 sorguda). Seçim buna göre değiştirilmedi, çünkü o zaman test seti tarafsız olmazdı.",
+ "adaylar": [
+  "Naive Bayes",
+  "Lojistik Regresyon",
+  "Doğrusal SVM",
+  "Random Forest",
+  "Gradient Boosting"
+ ],
+ "ana_metrik": "f2",
+ "sklearn": "1.10.0",
+ "egitim_satiri": 21069,
+ "ek_satir": 1381,
+ "test_satiri": 5268,
+ "gizleme": {
+  "Değiştirilmemiş": {
+   "Ham metin modeli": 99.52,
+   "Doğrusal SVM": 99.04
+  },
+  "Rastgele büyük/küçük harf": {
+   "Ham metin modeli": 96.06,
+   "Doğrusal SVM": 98.99
+  },
+  "Boşluk yerine /**/": {
+   "Ham metin modeli": 99.31,
+   "Doğrusal SVM": 99.73
+  },
+  "URL kodlama": {
+   "Ham metin modeli": 77.88,
+   "Doğrusal SVM": 99.04
+  }
+ },
+ "son_kontrol": {
+  "dogruluk": 0.975,
+  "kesinlik": 1.0,
+  "duyarlilik": 0.94737,
+  "f1": 0.97297,
+  "f2": 0.95745,
+  "mcc": 0.95095,
+  "roc_auc": 0.99749,
+  "pr_auc": 0.99737,
+  "yanlis_alarm_orani": 0.0,
+  "tn": 21,
+  "fp": 0,
+  "fn": 1,
+  "tp": 18
+ },
+ "modeller": [
+  {
+   "ad": "Naive Bayes",
+   "cv_f2": 0.99253,
+   "cv_f2_std": 0.0021,
+   "sure_ms": 0.61,
+   "egitim_sn": 2.1,
+   "test": {
+    "dogruluk": 0.99412,
+    "kesinlik": 0.992,
+    "duyarlilik": 0.99147,
+    "f1": 0.99174,
+    "f2": 0.99158,
+    "mcc": 0.98717,
+    "roc_auc": 0.99936,
+    "pr_auc": 0.99909,
+    "yanlis_alarm_orani": 0.00442,
+    "tn": 3377,
+    "fp": 15,
+    "fn": 16,
+    "tp": 1860
+   },
+   "zorlu": {
+    "dogruluk": 0.95,
+    "kesinlik": 0.90909,
+    "duyarlilik": 1.0,
+    "f1": 0.95238,
+    "f2": 0.98039,
+    "mcc": 0.90453,
+    "roc_auc": 0.99,
+    "pr_auc": 0.99017,
+    "yanlis_alarm_orani": 0.1,
+    "tn": 27,
+    "fp": 3,
+    "fn": 0,
+    "tp": 30
+   }
+  },
+  {
+   "ad": "Lojistik Regresyon",
+   "cv_f2": 0.99375,
+   "cv_f2_std": 0.002,
+   "sure_ms": 0.97,
+   "egitim_sn": 2.1,
+   "test": {
+    "dogruluk": 0.99753,
+    "kesinlik": 0.99946,
+    "duyarlilik": 0.9936,
+    "f1": 0.99652,
+    "f2": 0.99477,
+    "mcc": 0.99462,
+    "roc_auc": 0.99983,
+    "pr_auc": 0.99976,
+    "yanlis_alarm_orani": 0.00029,
+    "tn": 3391,
+    "fp": 1,
+    "fn": 12,
+    "tp": 1864
+   },
+   "zorlu": {
+    "dogruluk": 0.93333,
+    "kesinlik": 0.88235,
+    "duyarlilik": 1.0,
+    "f1": 0.9375,
+    "f2": 0.97403,
+    "mcc": 0.87447,
+    "roc_auc": 0.99889,
+    "pr_auc": 0.99892,
+    "yanlis_alarm_orani": 0.13333,
+    "tn": 26,
+    "fp": 4,
+    "fn": 0,
+    "tp": 30
+   }
+  },
+  {
+   "ad": "Doğrusal SVM",
+   "cv_f2": 0.99177,
+   "cv_f2_std": 0.00274,
+   "sure_ms": 2.43,
+   "egitim_sn": 2.7,
+   "test": {
+    "dogruluk": 0.9962,
+    "kesinlik": 0.99892,
+    "duyarlilik": 0.99041,
+    "f1": 0.99465,
+    "f2": 0.9921,
+    "mcc": 0.99173,
+    "roc_auc": 0.99967,
+    "pr_auc": 0.99957,
+    "yanlis_alarm_orani": 0.00059,
+    "tn": 3390,
+    "fp": 2,
+    "fn": 18,
+    "tp": 1858
+   },
+   "zorlu": {
+    "dogruluk": 0.98333,
+    "kesinlik": 0.96774,
+    "duyarlilik": 1.0,
+    "f1": 0.98361,
+    "f2": 0.99338,
+    "mcc": 0.9672,
+    "roc_auc": 0.99889,
+    "pr_auc": 0.99892,
+    "yanlis_alarm_orani": 0.03333,
+    "tn": 29,
+    "fp": 1,
+    "fn": 0,
+    "tp": 30
+   }
+  },
+  {
+   "ad": "Random Forest",
+   "cv_f2": 0.99274,
+   "cv_f2_std": 0.00239,
+   "sure_ms": 14.93,
+   "egitim_sn": 4.4,
+   "test": {
+    "dogruluk": 0.99772,
+    "kesinlik": 1.0,
+    "duyarlilik": 0.9936,
+    "f1": 0.99679,
+    "f2": 0.99488,
+    "mcc": 0.99504,
+    "roc_auc": 0.99949,
+    "pr_auc": 0.99952,
+    "yanlis_alarm_orani": 0.0,
+    "tn": 3392,
+    "fp": 0,
+    "fn": 12,
+    "tp": 1864
+   },
+   "zorlu": {
+    "dogruluk": 0.95,
+    "kesinlik": 0.90909,
+    "duyarlilik": 1.0,
+    "f1": 0.95238,
+    "f2": 0.98039,
+    "mcc": 0.90453,
+    "roc_auc": 0.99778,
+    "pr_auc": 0.99781,
+    "yanlis_alarm_orani": 0.1,
+    "tn": 27,
+    "fp": 3,
+    "fn": 0,
+    "tp": 30
+   }
+  },
+  {
+   "ad": "Gradient Boosting",
+   "cv_f2": 0.99333,
+   "cv_f2_std": 0.00179,
+   "sure_ms": 0.76,
+   "egitim_sn": 1.0,
+   "test": {
+    "dogruluk": 0.99715,
+    "kesinlik": 0.99839,
+    "duyarlilik": 0.9936,
+    "f1": 0.99599,
+    "f2": 0.99456,
+    "mcc": 0.99379,
+    "roc_auc": 0.99946,
+    "pr_auc": 0.99922,
+    "yanlis_alarm_orani": 0.00088,
+    "tn": 3389,
+    "fp": 3,
+    "fn": 12,
+    "tp": 1864
+   },
+   "zorlu": {
+    "dogruluk": 0.93333,
+    "kesinlik": 0.88235,
+    "duyarlilik": 1.0,
+    "f1": 0.9375,
+    "f2": 0.97403,
+    "mcc": 0.87447,
+    "roc_auc": 0.99333,
+    "pr_auc": 0.99393,
+    "yanlis_alarm_orani": 0.13333,
+    "tn": 26,
+    "fp": 4,
+    "fn": 0,
+    "tp": 30
+   }
+  }
+ ]
+}

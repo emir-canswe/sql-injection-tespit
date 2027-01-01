@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL Injection Tespit</title>
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+<script src="uygulama.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="ic">
+    <strong class="marka"><img src="ikon.svg" alt="" width="24" height="24"> SQL Injection Tespit</strong>
+    <nav aria-label="Ekranlar">
+      <a href="#girdi">Girdi Analiz</a>
+      <a href="#sonuc">Analiz Sonuç</a>
+      <a href="#modeller">Model Performans</a>
+      <a href="#gecmis">Analiz Geçmişi</a>
+    </nav>
+  </div>
+</header>
+
+<main class="ic">
+  <section id="ekran-girdi" hidden>
+    <h1>Girdi Analiz</h1>
+    <p class="alt">Bir web formuna yazılabilecek metni gir. Yazarken arka planda kontrol edilir.</p>
+    <form id="form">
+      <div id="kutu" class="kutu">
+        <label for="sorgu">Sorgu veya form girdisi</label>
+        <textarea id="sorgu" rows="6" maxlength="5000" spellcheck="false" autocomplete="off" placeholder="Örneğin: ' OR 1=1 --"></textarea>
+        <div class="durum" id="durum" role="status" aria-live="polite">
+          <span id="durum-ikon" class="durum-ikon" aria-hidden="true"></span>
+          <div><b id="durum-baslik"></b><span id="durum-metin"></span></div>
+          <span id="sayac" class="sayac">0 / 5000</span>
+        </div>
+      </div>
+      <button class="ana" id="analiz-dugme" disabled>Tam analizi başlat</button>
+      <p id="form-hata" class="hata" role="alert"></p>
+    </form>
+    <h2>Hazır örnekler</h2>
+    <div id="ornekler" class="ornekler"></div>
+  </section>
+
+  <section id="ekran-sonuc" hidden>
+    <h1>Analiz Sonuç</h1>
+    <div id="sonuc-bos" class="bos"><p>Henüz bir analiz seçilmedi.</p><a class="dugme" href="#girdi">Sorgu gir</a></div>
+    <div id="sonuc-icerik" hidden></div>
+  </section>
+
+  <section id="ekran-modeller" hidden>
+    <h1>Model Performans Paneli</h1>
+    <div id="modeller-icerik"><p class="alt">Yükleniyor…</p></div>
+  </section>
+
+  <section id="ekran-gecmis" hidden>
+    <div class="baslik-satir">
+      <h1>Analiz Geçmişi</h1>
+      <button id="temizle" class="tehlike">Geçmişi temizle</button>
+    </div>
+    <div class="filtre">
+      <input id="ara" type="search" placeholder="Sorgularda ara" aria-label="Sorgularda ara" maxlength="200">
+      <div class="secim" role="group" aria-label="Sonuç türü">
+        <button data-tur="hepsi" aria-pressed="true">Hepsi</button>
+        <button data-tur="saldiri" aria-pressed="false">Saldırı</button>
+        <button data-tur="temiz" aria-pressed="false">Temiz</button>
+      </div>
+    </div>
+    <div id="gecmis-liste"></div>
+    <button id="daha" hidden>Daha fazla göster</button>
+  </section>
+</main>
+
+<dialog id="onay">
+  <h2>Geçmiş temizlensin mi?</h2>
+  <p id="onay-metin"></p>
+  <form method="dialog"><button value="hayir">Vazgeç</button><button value="evet" class="tehlike dolu">Hepsini sil</button></form>
+</dialog>
+</body>
+</html>

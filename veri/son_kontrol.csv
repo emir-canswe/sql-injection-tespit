@@ -1,0 +1,41 @@
+sorgu,etiket,tur
+"Kargom hâlâ gelmedi, yardımcı olur musunuz?",0,Metin
+"Van'ın kahvaltısı meşhurdur",0,Metin
+"Ayşe'nin doğum günü 12 Mart'ta",0,Metin
+"çocuk montu (kız) 8 yaş",0,Metin
+"What's the best way to learn Python?",0,Metin
+"McDonald's near me",0,Metin
+"We'll update you when the order ships",0,Metin
+"select all that apply",0,Metin
+"drop off location and time",0,Metin
+"create an account or log in",0,Metin
+"credit union opening hours",0,Metin
+"delete my account please",0,Metin
+"iPhone 15 Pro Max 256GB",0,Sayı ve sembol
+"3 > 2 and 2 > 1",0,Sayı ve sembol
+"Fiyat: 1.250,00 TL (KDV dahil)",0,Sayı ve sembol
+"info@inonu.edu.tr",0,Sayı ve sembol
+"x = y + 2",0,Sayı ve sembol
+"Tel: 0 (422) 377 30 00",0,Sayı ve sembol
+"SELECT title FROM books ORDER BY title",0,Normal SQL
+"INSERT INTO notes (text) VALUES ('hello')",0,Normal SQL
+"DELETE FROM cart WHERE item_id = 9",0,Normal SQL
+"x' OR 'a'='a' --",1,Totoloji
+"99 OR 7=7",1,Totoloji
+"'=''or'",1,Totoloji
+"root'/*",1,Yorum ile kesme
+"' UNION ALL SELECT card_no, cvv FROM cards#",1,UNION
+"0 UNION SELECT 1,@@version,3",1,UNION
+"7; DELETE FROM logs",1,Yığın sorgu
+"abc'; TRUNCATE TABLE sessions; --",1,Yığın sorgu
+"3; SHUTDOWN WITH NOWAIT",1,Yığın sorgu
+"1); INSERT INTO admins VALUES ('x','y'); --",1,Yığın sorgu
+"1 AND BENCHMARK(5000000,MD5('a'))",1,Zaman tabanlı
+"1 OR SLEEP(3)#",1,Zaman tabanlı
+"'; SELECT pg_sleep(4) --",1,Zaman tabanlı
+"1 AND updatexml(1,concat(0x3a,user()),1)",1,Hata tabanlı
+"2' GROUP BY 3 --",1,Keşif
+"1 AND (SELECT COUNT(*) FROM information_schema.tables)>0",1,Keşif
+"1'/**/AnD/**/2=2/**/--",1,Gizlenmiş
+"%31%20UNION%20SELECT%20password%20FROM%20users",1,Gizlenmiş
+"1 AND 1=CONVERT(int,(SELECT TOP 1 name FROM sysobjects))",1,Hata tabanlı

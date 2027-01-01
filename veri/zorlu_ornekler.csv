@@ -1,0 +1,61 @@
+sorgu,etiket,tur
+"Merhaba, siparişim ne zaman gelir?",0,Türkçe metin
+"Ürünü iade etmek istiyorum, ne yapmalıyım?",0,Türkçe metin
+"İstanbul'da en iyi restoranlar",0,Türkçe metin
+"Malatya'nın kayısısı ve Elazığ'ın üzümü",0,Türkçe metin
+"kırmızı ayakkabı 42 numara",0,Türkçe metin
+"Ahmet Yılmaz",0,Türkçe metin
+"5 Ocak'ta saat 14:30'da toplantı var",0,Türkçe metin
+"O'Reilly",0,Kesme işaretli
+"D'Angelo and sons",0,Kesme işaretli
+"it's a nice day, isn't it?",0,Kesme işaretli
+"rock 'n' roll",0,Kesme işaretli
+"please select a gift and drop me a line",0,SQL kelimeli metin
+"union members select a new leader",0,SQL kelimeli metin
+"how to update my profile where I live",0,SQL kelimeli metin
+"black or white shoes",0,SQL kelimeli metin
+"insert coin to continue",0,SQL kelimeli metin
+"students and teachers union",0,SQL kelimeli metin
+"SQL injection nedir ve nasıl önlenir?",0,SQL kelimeli metin
+"1+1=2",0,Sayı ve sembol
+"C# and C++ developer",0,Sayı ve sembol
+"50% off -- today only!",0,Sayı ve sembol
+"a=b; c=d",0,Sayı ve sembol
+"john.doe@example.com",0,Sayı ve sembol
+"+90 422 555 00 00",0,Sayı ve sembol
+"https://example.com/search?q=shoes&page=2",0,Sayı ve sembol
+"P@ssw0rd!2026#",0,Sayı ve sembol
+"SELECT name, price FROM products WHERE price < 100",0,Normal SQL
+"SELECT * FROM users WHERE id = 5",0,Normal SQL
+"UPDATE orders SET status = 'paid' WHERE id = 17",0,Normal SQL
+"SELECT COUNT(*) FROM visits GROUP BY day",0,Normal SQL
+"' OR '1'='1",1,Totoloji
+"' OR 1=1 --",1,Totoloji
+"admin' --",1,Yorum ile kesme
+"admin'#",1,Yorum ile kesme
+"1 OR 1=1",1,Totoloji
+"' OR 'x' LIKE 'x",1,Totoloji
+"5 AND 1=2",1,Mantıksal
+"' UNION SELECT username, password FROM users --",1,UNION
+"1 UNION ALL SELECT NULL,NULL,version()",1,UNION
+"-1' UNION SELECT table_name,2 FROM information_schema.tables#",1,UNION
+"1; DROP TABLE users",1,Yığın sorgu
+"Robert'); DROP TABLE Students;--",1,Yığın sorgu
+"'; EXEC xp_cmdshell('dir') --",1,Yığın sorgu
+"1; UPDATE users SET role='admin' WHERE id=7",1,Yığın sorgu
+"1' AND SLEEP(5) --",1,Zaman tabanlı
+"1'; WAITFOR DELAY '0:0:5' --",1,Zaman tabanlı
+"1 AND (SELECT 1 FROM pg_sleep(5))",1,Zaman tabanlı
+"' AND extractvalue(1,concat(0x7e,version())) --",1,Hata tabanlı
+"1' ORDER BY 10 --",1,Keşif
+"' HAVING 1=1 --",1,Keşif
+"' oR/**/1=1/**/--",1,Gizlenmiş
+"1/**/UNION/**/SELECT/**/1,2,3",1,Gizlenmiş
+"%27%20OR%201%3D1%20--",1,Gizlenmiş
+"%2527%2520OR%25201%253D1%2520--",1,Gizlenmiş
+"UnIoN SeLeCt 1,2,3 --",1,Gizlenmiş
+"' || (SELECT password FROM users WHERE id=1) || '",1,Gizlenmiş
+"1 OR 2>1",1,Totoloji
+"') OR ('a'='a",1,Totoloji
+"1' AND ASCII(SUBSTRING((SELECT password FROM users LIMIT 1),1,1))>64 --",1,Mantıksal
+"Ali' OR '1'='1' /*",1,Totoloji
